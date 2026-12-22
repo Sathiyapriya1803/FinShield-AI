@@ -26,6 +26,8 @@ Random Forest Classifier with class balancing.
 
 ## Model Performance
 
+The model was evaluated using a selected prediction threshold of 0.2.
+
 | Metric | Score |
 |---|---:|
 | Precision | 0.924 |
@@ -34,7 +36,19 @@ Random Forest Classifier with class balancing.
 | ROC-AUC | 0.9399 |
 | PR-AUC | 0.8157 |
 
-Selected prediction threshold: 0.2
+## Confusion Matrix
+
+The following results were obtained at the default prediction threshold of 0.5.
+
+| | Predicted Clean | Predicted Fraud |
+|---|---:|---:|
+| Actual Clean | 45,488 | 2 |
+| Actual Fraud | 22 | 57 |
+
+### Fraud Classification Results (Threshold 0.5)
+- Precision: 0.97
+- Recall: 0.72
+- F1 Score: 0.83
 
 ## Key Features
 - Data preprocessing and cleaning
@@ -48,5 +62,4 @@ Selected prediction threshold: 0.2
 Completed – Initial machine learning implementation.
 
 ## Author
-FinShield AI Project
-
+Sathiyapriya
